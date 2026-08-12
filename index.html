@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>A Very Important Question ❤️</title>
+
+  <!-- Romantic fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+
+    * {
+      box-sizing: border-box;
+    }
+
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+
+    /* =========================================
+       BODY / BACKGROUND
+       ========================================= */
+
+    body {
+
+      min-height: 100vh;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      padding: 25px;
+
+      font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+      color: #4a3540;
+
+      /*
+       * IMPORTANT:
+       * Allow vertical scrolling on smaller phones.
+       */
+      overflow-x: hidden;
+      overflow-y: auto;
+
+      position: relative;
+
+      background:
+
+        radial-gradient(
+          circle at 10% 15%,
+          rgba(255,255,255,0.85) 0%,
+          transparent 25%
+        ),
+
+        radial-gradient(
+          circle at 90% 85%,
+          rgba(255,255,255,0.75) 0%,
+          transparent 28%
+        ),
+
+        radial-gradient(
+          circle at 50% 50%,
+          rgba(255,220,238,0.55) 0%,
+          transparent 45%
+        ),
+
+        linear-gradient(
+          135deg,
+          #ffd5e6 0%,
+          #f7d8ee 35%,
+          #e5d9ff 70%,
+          #d9e9ff 100%
+        );
+    }
+
+
+    /* =========================================
+       FLOATING HEARTS
+       ========================================= */
+
+    .hearts {
+
+      position: fixed;
+
+      inset: 0;
+
+      pointer-events: none;
+
+      overflow: hidden;
+
+      z-index: 0;
+    }
+
+
+    .heart {
+
+      position: absolute;
+
+      bottom: -60px;
+
+      color:
+        rgba(255,255,255,0.62);
+
+      animation:
+        floatHeart linear infinite;
+
+      text-shadow:
+        0 3px 10px
+        rgba(190,80,120,0.12);
+    }
+
+
+    .heart:nth-child(1) {
+      left: 8%;
+      font-size: 22px;
+      animation-duration: 10s;
+      animation-delay: 0s;
+    }
+
+
+    .heart:nth-child(2) {
+      left: 20%;
+      font-size: 30px;
+      animation-duration: 13s;
+      animation-delay: 2s;
+    }
+
+
+    .heart:nth-child(3) {
+      left: 35%;
+      font-size: 18px;
+      animation-duration: 11s;
+      animation-delay: 5s;
+    }
+
+
+    .heart:nth-child(4) {
+      left: 50%;
+      font-size: 27px;
+      animation-duration: 14s;
+      animation-delay: 1s;
+    }
+
+
+    .heart:nth-child(5) {
+      left: 65%;
+      font-size: 21px;
+      animation-duration: 12s;
+      animation-delay: 4s;
+    }
+
+
+    .heart:nth-child(6) {
+      left: 78%;
+      font-size: 34px;
+      animation-duration: 15s;
+      animation-delay: 3s;
+    }
+
+
+    .heart:nth-child(7) {
+      left: 90%;
+      font-size: 20px;
+      animation-duration: 11s;
+      animation-delay: 6s;
+    }
+
+
+    @keyframes floatHeart {
+
+      0% {
+        transform:
+          translateY(0)
+          translateX(0)
+          rotate(0deg);
+
+        opacity: 0;
+      }
+
+
+      10% {
+        opacity: 0.75;
+      }
+
+
+      50% {
+        transform:
+          translateY(-50vh)
+          translateX(25px)
+          rotate(15deg);
+      }
+
+
+      100% {
+        transform:
+          translateY(-115vh)
+          translateX(-25px)
+          rotate(-15deg);
+
+        opacity: 0;
+      }
+    }
+
+
+    /* =========================================
+       MAIN CARD
+       ========================================= */
+
+    .card {
+
+      width: 100%;
+
+      max-width: 480px;
+
+      padding: 42px 32px;
+
+      position: relative;
+
+      z-index: 2;
+
+      text-align: center;
+
+      background:
+        rgba(255,255,255,0.80);
+
+      backdrop-filter:
+        blur(15px);
+
+      -webkit-backdrop-filter:
+        blur(15px);
+
+      border:
+        1px solid
+        rgba(255,255,255,0.9);
+
+      border-radius: 32px;
+
+      box-shadow:
+
+        0 25px 70px
+        rgba(123,72,108,0.22),
+
+        0 5px 20px
+        rgba(255,255,255,0.55);
+
+      animation:
+        cardAppear 0.9s ease;
+    }
+
+
+    @keyframes cardAppear {
+
+      from {
+        opacity: 0;
+
+        transform:
+          translateY(25px)
+          scale(0.96);
+      }
+
+
+      to {
+        opacity: 1;
+
+        transform:
+          translateY(0)
+          scale(1);
+      }
+    }
+
+
+    /* =========================================
+       DECORATIONS
+       ========================================= */
+
+    .cross {
+
+      position: absolute;
+
+      color: #e78aaa;
+
+      opacity: 0.16;
+
+      font-size: 55px;
+
+      font-weight: bold;
+
+      pointer-events: none;
+    }
+
+
+    .cross.one {
+      top: 12px;
+      left: 20px;
+    }
+
+
+    .cross.two {
+      bottom: 12px;
+      right: 20px;
+    }
+
+
+    /* =========================================
+       STETHOSCOPE
+       ========================================= */
+
+    .stethoscope {
+
+      font-size: 58px;
+
+      margin-bottom: 4px;
+
+      filter:
+        drop-shadow(
+          0 5px 8px
+          rgba(190,80,120,0.15)
+        );
+
+      animation:
+        gentleFloat 3s ease-in-out infinite;
+    }
+
+
+    @keyframes gentleFloat {
+
+      0%,
+      100% {
+        transform:
+          translateY(0);
+      }
+
+
+      50% {
+        transform:
+          translateY(-6px);
+      }
+    }
+
+
+    /* =========================================
+       HEADING
+       ========================================= */
+
+    h1 {
+
+      margin:
+        8px 0 12px;
+
+      color:
+        #b7436c;
+
+      font-family:
+        "DM Serif Display",
+        Georgia,
+        serif;
+
+      font-size: 38px;
+
+      font-weight: 400;
+
+      letter-spacing:
+        -0.5px;
+    }
+
+
+    .subtitle {
+
+      margin-bottom: 28px;
+
+      color:
+        #876d7a;
+
+      font-family:
+        "Great Vibes",
+        cursive;
+
+      font-size: 27px;
+
+      line-height: 1.2;
+    }
+
+
+    /* =========================================
+       QUESTION
+       ========================================= */
+
+    .question {
+
+      font-size: 21px;
+
+      line-height: 1.65;
+
+      color:
+        #4d3b45;
+    }
+
+
+    .question strong {
+
+      color:
+        #a93e67;
+
+      font-weight: 600;
+    }
+
+
+    /* =========================================
+       NURSING NOTE
+       ========================================= */
+
+    .nursing-note {
+
+      background:
+
+        linear-gradient(
+          135deg,
+          rgba(255,239,246,0.92),
+          rgba(242,234,255,0.88)
+        );
+
+      border-left:
+        4px solid
+        #dc7194;
+
+      padding:
+        17px 18px;
+
+      margin:
+        25px 0;
+
+      border-radius:
+        14px;
+
+      font-size:
+        15.5px;
+
+      line-height:
+        1.55;
+
+      text-align:
+        left;
+
+      box-shadow:
+        0 5px 15px
+        rgba(160,87,118,0.08);
+    }
+
+
+    /* =========================================
+       DISCLAIMER
+       ========================================= */
+
+    .disclaimer {
+
+      background:
+        rgba(255,245,249,0.82);
+
+      border:
+        1px solid
+        rgba(225,159,183,0.25);
+
+      border-radius:
+        16px;
+
+      padding:
+        15px;
+
+      margin-top:
+        20px;
+
+      color:
+        #826b75;
+
+      font-size:
+        14.5px;
+
+      line-height:
+        1.5;
+
+      font-style:
+        italic;
+    }
+
+
+    /* =========================================
+       BUTTON AREA
+       ========================================= */
+
+    .buttons {
+
+      display:
+        flex;
+
+      justify-content:
+        center;
+
+      align-items:
+        center;
+
+      gap:
+        14px;
+
+      flex-wrap:
+        wrap;
+
+      margin-top:
+        28px;
+
+      min-height:
+        65px;
+    }
+
+
+    button {
+
+      border:
+        none;
+
+      padding:
+        15px 27px;
+
+      border-radius:
+        50px;
+
+      font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+      font-size:
+        17px;
+
+      font-weight:
+        600;
+
+      cursor:
+        pointer;
+
+      -webkit-tap-highlight-color:
+        transparent;
+
+      transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+      touch-action:
+        manipulation;
+    }
+
+
+    /* =========================================
+       YES BUTTON
+       ========================================= */
+
+    #yes {
+
+      color:
+        white;
+
+      background:
+
+        linear-gradient(
+          135deg,
+          #e45d88,
+          #bd4670
+        );
+
+      box-shadow:
+        0 8px 20px
+        rgba(190,68,111,0.25);
+
+      position:
+        relative;
+
+      z-index:
+        5;
+    }
+
+
+    #yes:hover {
+
+      transform:
+        translateY(-2px)
+        scale(1.06);
+
+      box-shadow:
+        0 12px 25px
+        rgba(190,68,111,0.35);
+    }
+
+
+    /* =========================================
+       NO BUTTON
+       ========================================= */
+
+    #no {
+
+      color:
+        #705d66;
+
+      background:
+        rgba(255,255,255,0.88);
+
+      border:
+        1px solid
+        rgba(200,175,185,0.4);
+
+      position:
+        relative;
+
+      z-index:
+        10;
+    }
+
+
+    #no:hover {
+
+      box-shadow:
+        0 7px 18px
+        rgba(120,90,105,0.15);
+    }
+
+
+    /*
+     * FINAL RUNAWAY NO BUTTON
+     */
+
+    .no-running {
+
+      position:
+        fixed !important;
+
+      z-index:
+        9999 !important;
+
+      margin:
+        0 !important;
+
+      white-space:
+        nowrap;
+
+      transition:
+        left 0.16s ease,
+        top 0.16s ease;
+    }
+
+
+    /* =========================================
+       SUCCESS SCREEN
+       ========================================= */
+
+    .success-icon {
+
+      font-size:
+        65px;
+
+      margin:
+        10px;
+    }
+
+
+    .success {
+
+      color:
+        #b7436c;
+    }
+
+
+    .details {
+
+      background:
+
+        linear-gradient(
+          135deg,
+          rgba(255,237,245,0.92),
+          rgba(241,235,255,0.92)
+        );
+
+      padding:
+        20px;
+
+      border-radius:
+        18px;
+
+      margin-top:
+        20px;
+
+      font-size:
+        17px;
+
+      line-height:
+        1.7;
+
+      border:
+        1px solid
+        rgba(220,150,175,0.2);
+    }
+
+
+    /* =========================================
+       PULSE
+       ========================================= */
+
+    .pulse {
+
+      animation:
+        pulse 1.3s infinite;
+    }
+
+
+    @keyframes pulse {
+
+      0% {
+        transform:
+          scale(1);
+      }
+
+      50% {
+        transform:
+          scale(1.12);
+      }
+
+      100% {
+        transform:
+          scale(1);
+      }
+    }
+
+
+    /* =========================================
+       MOBILE
+       ========================================= */
+
+    @media (max-width: 500px) {
+
+      body {
+        padding:
+          15px;
+
+        align-items:
+          flex-start;
+      }
+
+
+      .card {
+
+        margin-top:
+          15px;
+
+        margin-bottom:
+          15px;
+
+        padding:
+          32px 21px;
+
+        border-radius:
+          27px;
+      }
+
+
+      h1 {
+        font-size:
+          32px;
+      }
+
+
+      .subtitle {
+        font-size:
+          24px;
+      }
+
+
+      .question {
+        font-size:
+          19px;
+      }
+
+
+      .nursing-note {
+        font-size:
+          14.5px;
+      }
+
+
+      button {
+
+        font-size:
+          16px;
+
+        padding:
+          13px 21px;
+      }
+    }
+
+  </style>
+</head>
+
+
+<body>
+
+
+  <!-- =========================================
+       FLOATING HEARTS
+       ========================================= -->
+
+  <div class="hearts">
+
+    <div class="heart">♡</div>
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+
+  </div>
+
+
+  <!-- =========================================
+       MAIN CARD
+       ========================================= -->
+
+  <div
+    class="card"
+    id="card"
+  >
+
+    <div class="cross one">
+      +
+    </div>
+
+    <div class="cross two">
+      +
+    </div>
+
+
+    <div class="stethoscope">
+      🩺
+    </div>
+
+
+    <h1>
+      Hey, Nurse ❤️
+    </h1>
+
+
+    <p class="subtitle">
+      Your patient has a very important question...
+    </p>
+
+
+    <div class="nursing-note">
+
+      <strong>
+        📝 Nursing Note:
+      </strong>
+
+      <br>
+
+      Patient presents with an elevated heart rate,
+      excessive smiling, and a strong desire to take
+      one very cute nursing student out to dinner.
+
+    </div>
+
+
+    <p class="question">
+
+      Would you like to go to dinner with me at
+
+      <strong>
+        6:00 PM on Saturday, August 22, 2026
+      </strong>?
+
+      🍝🌹
+
+    </p>
+
+
+    <p>
+
+      <em>
+        Recommended treatment:
+        Sushi & Ice cream ❤️
+      </em>
+
+    </p>
+
+
+    <div class="disclaimer">
+
+      ⚠️ <strong>Disclaimer:</strong>
+
+      <br>
+
+      I might be a little nervous..
+      but as they say, you get butterflies
+      around your crush..❤️
+
+    </div>
+
+
+    <div class="buttons">
+
+
+      <button
+        type="button"
+        id="yes"
+        onclick="yesClicked()"
+      >
+        Yes! ❤️
+      </button>
+
+
+      <button
+        type="button"
+        id="no"
+        onclick="noClicked()"
+      >
+        No loser!
+      </button>
+
+
+    </div>
+
+  </div>
+
+
+
+  <script>
+
+    let noClicks = 0;
+
+    let finalNoMode = false;
+
+    let lastMouseX = 0;
+
+    let lastMouseY = 0;
+
+
+    /* =========================================
+       TRACK POINTER
+       ========================================= */
+
+    document.addEventListener(
+      "pointermove",
+      function(event) {
+
+        lastMouseX = event.clientX;
+
+        lastMouseY = event.clientY;
+
+      }
+    );
+
+
+    /* =========================================
+       YES BUTTON
+       ========================================= */
+
+    function yesClicked() {
+
+      document.getElementById("card").innerHTML = `
+
+        <div class="success-icon pulse">
+          🩺❤️
+        </div>
+
+        <h1 class="success">
+          Diagnosis: Date confirmed at 6 PM
+          August 22nd &lt;33
+        </h1>
+
+        <p class="question">
+
+          Looks like we have a confirmed case of
+
+          <strong>
+            dinner together
+          </strong>.
+
+          🥰
+
+        </p>
+
+
+        <div class="details">
+
+          <strong>
+            🩺 Patient Care Plan
+          </strong>
+
+          <br><br>
+
+          📅 <strong>Date:</strong>
+          Saturday, August 22, 2026
+
+          <br>
+
+          ⏰ <strong>Time:</strong>
+          6:00 PM
+
+          <br>
+
+          🍝 <strong>Treatment:</strong>
+          Dinner
+
+          <br>
+
+          🌹 <strong>Company:</strong>
+          You + Me
+
+          <br>
+
+          ❤️ <strong>Expected Outcome:</strong>
+          A very good evening
+
+        </div>
+
+
+        <div class="disclaimer">
+
+          ⚠️ <strong>Important Disclaimer:</strong>
+
+          <br>
+
+          I may be a little shy at first...
+          but that wouldn't matter with you. ❤️
+
+        </div>
+
+
+        <p style="margin-top:25px;">
+
+          No need to check my vitals...
+
+          <br>
+
+          <strong>
+            you already make my heart race. ❤️
+          </strong>
+
+        </p>
+
+
+        <div style="
+          font-size:45px;
+          margin-top:20px;
+        ">
+
+          🩺 🍝 🌹 ❤️
+
+        </div>
+
+      `;
+    }
+
+
+
+    /* =========================================
+       NO BUTTON
+       ========================================= */
+
+    function noClicked() {
+
+      const noButton =
+        document.getElementById("no");
+
+      const yesButton =
+        document.getElementById("yes");
+
+
+      if (finalNoMode) {
+
+        moveNoButton();
+
+        return;
+
+      }
+
+
+      noClicks++;
+
+
+      const messages = [
+
+        "Are you sure? :(",
+
+        "Let's reassess that answer? 🩺",
+
+        "gross",
+
+        "I think you're lame and gross :",
+
+        "Maybe we should run another assessment? :)",
+
+        "ew fricking loser get away!",
+
+        "What if you get to play with my cute frenchie emo son! <3",
+
+        "final answer no!!"
+
+      ];
+
+
+      const messageIndex =
+        Math.min(
+          noClicks - 1,
+          messages.length - 1
+        );
+
+
+      noButton.textContent =
+        messages[messageIndex];
+
+
+      /* YES gets bigger */
+
+      const yesScale =
+        1 + Math.min(
+          noClicks * 0.08,
+          0.5
+        );
+
+
+      yesButton.style.transform =
+        `scale(${yesScale})`;
+
+
+      /* NO gets smaller */
+
+      const noScale =
+        Math.max(
+          1 - noClicks * 0.08,
+          0.6
+        );
+
+
+      noButton.style.transform =
+        `scale(${noScale})`;
+
+
+      /*
+       * Once the final message appears,
+       * activate runaway mode.
+       */
+
+      if (
+        noClicks >= messages.length
+      ) {
+
+        activateRunawayMode();
+
+      }
+
+    }
+
+
+
+    /* =========================================
+       ACTIVATE RUNAWAY MODE
+       ========================================= */
+
+    function activateRunawayMode() {
+
+      if (finalNoMode) {
+        return;
+      }
+
+
+      const noButton =
+        document.getElementById("no");
+
+
+      finalNoMode = true;
+
+
+      noButton.classList.add(
+        "no-running"
+      );
+
+
+      /*
+       * Keep it readable.
+       */
+
+      noButton.style.transform =
+        "scale(1)";
+
+
+      /*
+       * Move immediately.
+       */
+
+      moveNoButton();
+
+    }
+
+
+
+    /* =========================================
+       MOVE NO BUTTON AWAY FROM POINTER
+       ========================================= */
+
+    function moveNoButton() {
+
+      if (!finalNoMode) {
+        return;
+      }
+
+
+      const noButton =
+        document.getElementById("no");
+
+
+      if (!noButton) {
+        return;
+      }
+
+
+      const padding = 20;
+
+
+      const buttonWidth =
+        noButton.offsetWidth;
+
+
+      const buttonHeight =
+        noButton.offsetHeight;
+
+
+      const maxX =
+        Math.max(
+          padding,
+          window.innerWidth -
+          buttonWidth -
+          padding
+        );
+
+
+      const maxY =
+        Math.max(
+          padding,
+          window.innerHeight -
+          buttonHeight -
+          padding
+        );
+
+
+      let randomX;
+
+      let randomY;
+
+
+      /*
+       * Try several times to find a location
+       * far away from the pointer.
+       */
+
+      let attempts = 0;
+
+
+      do {
+
+        randomX =
+          padding +
+          Math.random() *
+          Math.max(
+            1,
+            maxX - padding
+          );
+
+
+        randomY =
+          padding +
+          Math.random() *
+          Math.max(
+            1,
+            maxY - padding
+          );
+
+
+        attempts++;
+
+
+        const buttonCenterX =
+          randomX +
+          buttonWidth / 2;
+
+
+        const buttonCenterY =
+          randomY +
+          buttonHeight / 2;
+
+
+        const distanceX =
+          buttonCenterX -
+          lastMouseX;
+
+
+        const distanceY =
+          buttonCenterY -
+          lastMouseY;
+
+
+        const distance =
+          Math.sqrt(
+            distanceX * distanceX +
+            distanceY * distanceY
+          );
+
+
+        /*
+         * 180px minimum distance from cursor.
+         */
+
+        if (
+          distance > 180 ||
+          attempts >= 30
+        ) {
+
+          break;
+
+        }
+
+      } while (true);
+
+
+      noButton.style.left =
+        `${randomX}px`;
+
+
+      noButton.style.top =
+        `${randomY}px`;
+
+    }
+
+
+
+    /* =========================================
+       DESKTOP + MOBILE POINTER SUPPORT
+       ========================================= */
+
+    document.addEventListener(
+      "pointerover",
+      function(event) {
+
+        if (!finalNoMode) {
+          return;
+        }
+
+
+        const noButton =
+          document.getElementById("no");
+
+
+        if (!noButton) {
+          return;
+        }
+
+
+        if (
+          event.target === noButton ||
+          noButton.contains(event.target)
+        ) {
+
+          moveNoButton();
+
+        }
+
+      }
+    );
+
+
+    /*
+     * If someone somehow manages to press it,
+     * immediately move it again.
+     */
+
+    document.addEventListener(
+      "pointerdown",
+      function(event) {
+
+        if (!finalNoMode) {
+          return;
+        }
+
+
+        const noButton =
+          document.getElementById("no");
+
+
+        if (!noButton) {
+          return;
+        }
+
+
+        if (
+          event.target === noButton ||
+          noButton.contains(event.target)
+        ) {
+
+          event.preventDefault();
+
+          moveNoButton();
+
+        }
+
+      }
+    );
+
+
+    /* =========================================
+       RESIZE SUPPORT
+       ========================================= */
+
+    window.addEventListener(
+      "resize",
+      function() {
+
+        if (finalNoMode) {
+
+          moveNoButton();
+
+        }
+
+      }
+    );
+
+  </script>
+
+</body>
+</html>
